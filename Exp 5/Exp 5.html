@@ -1,61 +1,72 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width", initial-scale="1"
-</head>    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
 <body>
-    <h1 align="center"> Hotel Room Booking Form</h1>
+
+    <h1 align="center">Student Registration Form</h1> 
     <hr><br>
 
-    <form action="#" align="Center">
-        <label for="Full Name"> Full Name :</label>
-        <input type="text" name="Full name" id ="full name">
-        <br><br>
+    <form method="post" action="submit.PHP" align="center">
 
-        <label for="email">E-Mail :</label>
-        <input type="email">
-        <br><br>
-
-        <label for="Phone">Phone :</label>
-        <input type="tel" name="Phone" id="Phone">
-        <br><br>
-
-        <label for="Check In">Check In: </label>
-        <input type="date" name="Check In" id="Check Out">
-        <br><br>
-
-        <label for=""Check Out">Check Out :</label>
-        <input type="date" name=""Check Out" id="Check Out">
-        <br><br>
-
-        <label for="Room"> Room Type :</label>
-        <select name="Room" id="Room">
-            <option value="Single">Single</option>
-            <option value="Double">Double</option>
-            <option value="Deluxe">Deluxe</option>
-            <option value="Suite">Suite</option>
-        </select>
-        <br><br>
-
-        <label for="Guest">No of Guest :</label>
-        <input type="number" name="Guest" id="Guest">
-        <br><br>
-
-        <label for="Request">Special Request</label>
+        <div>  
+            <label for="Full Name">Full Name :</label>
+            <input type="text" name="Full Name" placeholder="Enter Your Full Name" required>
+        </div>
         <br>
-        <textarea name="" id="Guest" rows="Guest" cols="40"></textarea>
-        <br><br>
+        <div>
+            <label for="Email">E-mail :</label>
+            <input type="email" name="Email"placeholder="Enter Your Email Address" required>
+        </div>
+        <br>
+        <div>
+            <label for="Password">Password :</label>
+            <input type="password" name="Password" placeholder="Enter Password" required>
+        </div>
+        <br>
+        <div>
+            <label for="Gender">Gender :</label>
+            <input type="radio" name="Gender" value="male" required>Male
+            <input type="radio" name="Gender" value="Female" required>Female
+            <input type="radio" name="Gender" value="Other" required>Other
+        </div>
+        <br>
+        <div>
+            <label for="Course">Course :</label>
+            <select name="Course" id="Course" required>
+                <option value="Course">Select Course</option>
+                <option value="BTech">BTech</option>
+                <option value="MTech">MTech</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="Contact No">Contact No :</label>
+            <input type="tel" name="Contact No" placeholder="Enter Phone Number" required>
+        </div>
+        <br>
+        <div>
+            <label for="Address">Address :</label>
+            <br>
+            <textarea name="Address"  rows="4" cols="40"  placeholder="Enter Your Address" id="Address" required></textarea>
+        </div>
+        <br>
+        <div>
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+        </div>
 
-        <Button type=""submit>Book Now</Button>
-        <Button type="reset">Reset Form</Button>
     </form>
-<br><hr>
-<footer align="center">
-    <h2>About Me</h2>
-    <p>Aditya Maurya</p>
-    <p>2026b01010062</p>
-    &copy; 2026 Hotel Room Booking Form
-</footer>
+    <hr><br>
+    <footer align="center">
+      <p>  &copy; 2026 Name:Aditya Maurya<br>
+         Student Registration Portal</p>
+    </footer>
 </body>
 </html>
